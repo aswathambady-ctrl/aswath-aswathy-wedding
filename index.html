@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aswath &amp; Aswathy Wedding Invitation</title>
+  <meta name="description" content="Wedding invitation for Aswath and Aswathy">
+  <style>
+    :root {
+      --cream: #fffaf1;
+      --gold: #b78a45;
+      --ink: #2f2a25;
+      --rose: #8d4d63;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at top left, rgba(183, 138, 69, .12), transparent 28rem),
+        linear-gradient(135deg, #fffdf8, var(--cream));
+      font-family: Georgia, 'Times New Roman', serif;
+    }
+
+    .invitation {
+      width: min(92%, 760px);
+      min-height: calc(100vh - 48px);
+      margin: 24px auto;
+      display: grid;
+      place-items: center;
+      position: relative;
+      text-align: center;
+      border: 1px solid rgba(183, 138, 69, .55);
+      background: rgba(255, 255, 255, .72);
+      box-shadow: 0 18px 50px rgba(71, 52, 27, .12);
+    }
+
+    .invitation::before,
+    .invitation::after {
+      content: '';
+      position: absolute;
+      inset: 14px;
+      border: 1px solid rgba(183, 138, 69, .25);
+      pointer-events: none;
+    }
+
+    .invitation::after {
+      inset: 22px;
+      border-style: dotted;
+    }
+
+    .content {
+      width: min(80%, 600px);
+      padding: 64px 20px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .flourish {
+      color: var(--gold);
+      letter-spacing: .35em;
+      font-size: 1.1rem;
+    }
+
+    h1 {
+      margin: 28px 0 18px;
+      color: var(--rose);
+      font-size: clamp(3rem, 10vw, 5.6rem);
+      font-weight: normal;
+      line-height: .92;
+    }
+
+    h1 span {
+      display: block;
+      margin: 18px 0;
+      color: var(--gold);
+      font-size: .42em;
+      font-style: italic;
+      line-height: 1;
+    }
+
+    .subtitle {
+      margin: 0 auto 26px;
+      max-width: 440px;
+      font-size: clamp(1.05rem, 2.5vw, 1.3rem);
+      line-height: 1.7;
+    }
+
+    .divider {
+      width: 90px;
+      height: 1px;
+      margin: 22px auto;
+      background: var(--gold);
+    }
+
+    .details {
+      font-size: 1.05rem;
+      line-height: 1.9;
+    }
+
+    .details strong {
+      display: block;
+      color: var(--rose);
+      font-size: 1.28rem;
+      font-weight: normal;
+    }
+
+    @media (max-width: 520px) {
+      .invitation {
+        width: calc(100% - 24px);
+        min-height: calc(100vh - 24px);
+        margin: 12px auto;
+      }
+      .content { width: 88%; }
+      h1 { font-size: 3.6rem; }
+    }
+  </style>
+</head>
+<body>
+  <main class="invitation">
+    <section class="content" aria-label="Wedding invitation">
+      <div class="flourish" aria-hidden="true">✦ ✦ ✦</div>
+      <p class="subtitle">Together with their families</p>
+      <h1>
+        Aswath
+        <span>&amp;</span>
+        Aswathy
+      </h1>
+      <div class="divider"></div>
+      <p class="subtitle">joyfully invite you to celebrate their wedding</p>
+    </section>
+  </main>
+</body>
+</html>
